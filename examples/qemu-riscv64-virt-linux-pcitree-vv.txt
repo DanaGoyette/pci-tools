@@ -1,0 +1,102 @@
+[0000]
+├──00:00.0 Host bridge [0600]: Red Hat, Inc. QEMU PCIe Host bridge [1b36:0008]
+│
+├─┬00:01.0 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│ │   Link: Gen1 x1 < Cap: Gen4 x32
+│ │   ASPM: L0s-
+│ └─┬01:00.0 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe-to-PCI bridge [1b36:000e] (prog-if 00 [Normal decode])
+│   │   Link: Gen1 x1
+│   │   ASPM: L0s-
+│   ├──02:01.0 Audio device [0403]: Intel Corporation 82801I (ICH9 Family) HD Audio Controller [8086:293e] (rev 03) (prog-if 00 [HDA compatible])
+│   │     Driver: snd_hda_intel
+│   ├──02:02.0 Multimedia audio controller [0401]: Intel Corporation 82801AA AC'97 Audio Controller [8086:2415] (rev 01)
+│   ├──02:03.0 Multimedia audio controller [0401]: Ensoniq ES1370 [AudioPCI] [1274:5000]
+│   └──02:04.0 System peripheral [0880]: Intel Corporation 6300ESB Watchdog Timer [8086:25ab]
+│
+├─┬00:01.1 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│ │   Link: Gen1 x1 < Cap: Gen4 x32
+│ │   ASPM: L0s-
+│ └──03:00.0 Ethernet controller [0200]: Red Hat, Inc. Virtio 1.0 network device [1af4:1041] (rev 01)
+│       Driver: virtio-pci
+│       Link: Gen1 x1
+│       ASPM: L0s-
+│
+├─┬00:01.2 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│ │   Link: Gen1 x1 < Cap: Gen4 x32
+│ │   ASPM: L0s-
+│ └──04:00.0 USB controller [0c03]: Red Hat, Inc. QEMU XHCI Host Controller [1b36:000d] (rev 01) (prog-if 30 [XHCI])
+│       Driver: xhci_hcd
+│       Link: Gen1 x1
+│       ASPM: L0s-
+│
+├─┬00:01.3 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│ │   Link: Gen1 x1 < Cap: Gen4 x32
+│ │   ASPM: L0s-
+│ └──05:00.0 SCSI storage controller [0100]: Red Hat, Inc. Virtio 1.0 SCSI [1af4:1048] (rev 01) (prog-if 00 [Vendor specific])
+│       Driver: virtio-pci
+│       Link: Gen1 x1
+│       ASPM: L0s-
+│
+├─┬00:01.4 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│ │   Link: Gen1 x1 < Cap: Gen4 x32
+│ │   ASPM: L0s-
+│ └──06:00.0 Communication controller [0780]: Red Hat, Inc. Virtio 1.0 console [1af4:1043] (rev 01)
+│       Driver: virtio-pci
+│       Link: Gen1 x1
+│       ASPM: L0s-
+│
+├─┬00:01.5 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│ │   Link: Gen1 x1 < Cap: Gen4 x32
+│ │   ASPM: L0s-
+│ └──07:00.0 SCSI storage controller [0100]: Red Hat, Inc. Virtio 1.0 block device [1af4:1042] (rev 01) (prog-if 00 [Vendor specific])
+│       Driver: virtio-pci
+│       Link: Gen1 x1
+│       ASPM: L0s-
+│
+├─┬00:01.6 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│ │   Link: Gen1 x1 < Cap: Gen4 x32
+│ │   ASPM: L0s-
+│ └──08:00.0 Unclassified device [00ff]: Red Hat, Inc. Virtio 1.0 balloon [1af4:1045] (rev 01)
+│       Driver: virtio-pci
+│       Link: Gen1 x1
+│       ASPM: L0s-
+│
+├─┬00:01.7 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│ │   Link: Gen1 x1 < Cap: Gen4 x32
+│ │   ASPM: L0s-
+│ └──09:00.0 Unclassified device [00ff]: Red Hat, Inc. Virtio 1.0 RNG [1af4:1044] (rev 01)
+│       Driver: virtio-pci
+│       Link: Gen1 x1
+│       ASPM: L0s-
+│
+├─┬00:02.0 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│ │   Link: Gen1 x1 < Cap: Gen4 x32
+│ │   ASPM: L0s-
+│ └──0a:00.0 VGA compatible controller [0300]: Red Hat, Inc. Virtio 1.0 GPU [1af4:1050] (rev 01) (prog-if 00 [VGA controller])
+│       Driver: virtio-pci
+│       Link: Gen1 x1
+│       ASPM: L0s-
+│
+├─┬00:02.1 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│     Link: Gen4 x32
+│     ASPM: L0s-
+│
+├─┬00:02.2 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│     Link: Gen4 x32
+│     ASPM: L0s-
+│
+├─┬00:02.3 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│     Link: Gen4 x32
+│     ASPM: L0s-
+│
+├─┬00:02.4 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│     Link: Gen4 x32
+│     ASPM: L0s-
+│
+├─┬00:02.5 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+│     Link: Gen4 x32
+│     ASPM: L0s-
+│
+└─┬00:02.6 PCI bridge [0604]: Red Hat, Inc. QEMU PCIe Root port [1b36:000c] (prog-if 00 [Normal decode])
+      Link: Gen4 x32
+      ASPM: L0s-
